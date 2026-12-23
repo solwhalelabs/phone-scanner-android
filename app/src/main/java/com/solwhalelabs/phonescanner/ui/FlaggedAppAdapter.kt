@@ -66,8 +66,7 @@ class FlaggedAppAdapter(
                 }
             }
 
-            binding.tvReasons.text = item.flags.joinToString("
-") { flag ->
+            binding.tvReasons.text = item.flags.joinToString("\n") { flag ->
                 "• ${flag.title}: ${flag.detail}"
             }
 
