@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SolWhale Phone Scanner</string>
+    <string name="offline_badge">100% Offline · Zero Internet Permission</string>
+    <string name="scan_cta">Scan This Phone</string>
+    <string name="scanning_label">Scanning device…</string>
+    <string name="scan_again_label">Scan Again</string>
+    <string name="stat_scanned">Apps scanned</string>
+    <string name="stat_sideloaded">Sideloaded</string>
+    <string name="stat_high_risk">High-risk combos</string>
+    <string name="stat_indicators">Known indicators</string>
+    <string name="filter_all">All Flagged</string>
+    <string name="filter_indicators">Indicators</string>
+    <string name="filter_high_risk">High-Risk</string>
+    <string name="filter_sideloaded">Sideloaded</string>
+    <string name="badge_indicator">Indicator</string>
+    <string name="badge_high_risk">High-Risk</string>
+    <string name="badge_sideloaded">Sideloaded</string>
+    <string name="installer_label">Installer: %1$s</string>
+    <string name="open_app_info">Open App Info</string>
+    <string name="empty_clean_scan">No sideloaded apps, high-risk permission combos, or known indicators detected.</string>
+    <string name="empty_filter_match">No apps match this filter.</string>
+    <string name="settings_open_failed">Could not open Android App Info.</string>
+    <string name="footer_disclosure">On-device only · Uses QUERY_ALL_PACKAGES · Zero network access</string>
+</resources>

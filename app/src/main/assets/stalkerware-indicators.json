@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "attribution": "Documented Android stalkerware and commercial spyware package naming conventions attributed to Coalition Against Stalkerware and ESET indicator lists.",
+  "indicators": [
+    { "id": "sw-mspy", "family": "mSpy", "matchType": "prefix", "pattern": "com.mspy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-flexispy", "family": "FlexiSPY", "matchType": "prefix", "pattern": "com.flexispy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-cerberus", "family": "Cerberus", "matchType": "prefix", "pattern": "com.cerberusapp.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-hoverwatch", "family": "Hoverwatch", "matchType": "prefix", "pattern": "com.hoverwatch.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-kidsguard", "family": "KidsGuard Pro", "matchType": "prefix", "pattern": "com.kidsguard.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-clevguard", "family": "ClevGuard", "matchType": "prefix", "pattern": "com.clevguard.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-cocospy", "family": "Cocospy", "matchType": "prefix", "pattern": "com.cocospy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-spyic", "family": "Spyic", "matchType": "prefix", "pattern": "com.spyic.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-thetruthspy", "family": "TheTruthSpy", "matchType": "prefix", "pattern": "com.thetruthspy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-mobistealth", "family": "MobiStealth", "matchType": "prefix", "pattern": "com.mobistealth.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-xnspy", "family": "XNSPY", "matchType": "prefix", "pattern": "com.xnspy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-spyzie", "family": "Spyzie", "matchType": "prefix", "pattern": "com.spyzie.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-spyera", "family": "Spyera", "matchType": "prefix", "pattern": "com.spyera.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-ispyoo", "family": "iSpyoo", "matchType": "prefix", "pattern": "com.ispyoo.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-copy9", "family": "Copy9", "matchType": "prefix", "pattern": "com.copy9.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-umobix", "family": "uMobix", "matchType": "prefix", "pattern": "com.umobix.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-eyezy", "family": "eyeZy", "matchType": "prefix", "pattern": "com.eyezy.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-spybubble", "family": "SpyBubble", "matchType": "prefix", "pattern": "com.spybubble.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-highster", "family": "Highster Mobile", "matchType": "prefix", "pattern": "com.highstermobile.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-stealthgenie", "family": "StealthGenie", "matchType": "prefix", "pattern": "com.stealthgenie.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-spyhuman", "family": "SpyHuman", "matchType": "prefix", "pattern": "com.spyhuman.", "source": "Coalition Against Stalkerware / ESET" },
+    { "id": "sw-reptilicus", "family": "Reptilicus", "matchType": "prefix", "pattern": "com.reptilicus.", "source": "Coalition Against Stalkerware / ESET" }
+  ]
+}

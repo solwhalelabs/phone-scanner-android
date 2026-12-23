@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#07090D</color>
+    <color name="bg_card">#0D1117</color>
+    <color name="bg_card_elevated">#121923</color>
+    <color name="border_subtle">#1E293B</color>
+    <color name="accent_teal">#2DD4BF</color>
+    <color name="accent_teal_dim">#1A2DD4BF</color>
+    <color name="accent_blue">#58A6FF</color>
+    <color name="accent_blue_dim">#1A58A6FF</color>
+    <color name="accent_amber">#FBBF24</color>
+    <color name="accent_amber_dim">#1AFBBF24</color>
+    <color name="accent_red">#F87171</color>
+    <color name="accent_red_dim">#1AF87171</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_muted">#94A3B8</color>
+</resources>
