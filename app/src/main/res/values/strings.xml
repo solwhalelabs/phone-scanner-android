@@ -23,4 +23,33 @@
     <string name="empty_filter_match">No apps match this filter.</string>
     <string name="settings_open_failed">Could not open Android App Info.</string>
     <string name="footer_disclosure">On-device only · Uses QUERY_ALL_PACKAGES · Zero network access</string>
+
+    <!-- NullSpy Pro v1.1.0 -->
+    <string name="pro_panel_title">NullSpy Pro</string>
+    <string name="pro_status_locked">Pro locked</string>
+    <string name="pro_status_active">Pro active</string>
+    <string name="pro_unlock_cta">Unlock Pro</string>
+    <string name="pro_manage_cta">Pro Plans</string>
+    <string name="pro_auto_scan_label">Auto-Scan</string>
+    <string name="pro_schedule_off">Off</string>
+    <string name="pro_schedule_daily">Daily</string>
+    <string name="pro_schedule_weekly">Weekly</string>
+    <string name="pro_install_alerts_label">New-Install Alerts</string>
+    <string name="pro_export_pdf_cta">Export PDF</string>
+    <string name="pro_export_pdf_failed">Could not create local PDF report.</string>
+    <string name="pro_export_pdf_no_report">Run a scan first to export a PDF report.</string>
+    <string name="pro_notifications_denied">Notification permission declined. Background alerts stay muted until allowed in Android Settings.</string>
+    <string name="pro_dialog_title">NullSpy Pro</string>
+    <string name="pro_dialog_features">• Scheduled offline Auto-Scans (Daily or Weekly)
+• New-Install local alerts for flagged apps
+• One-tap on-device PDF report export
+• Core scanning stays 100% offline with zero INTERNET permission</string>
+    <string name="pro_plan_monthly_cta">Monthly — $4.99 / mo</string>
+    <string name="pro_plan_lifetime_cta">Lifetime — $19.99 once</string>
+    <string name="pro_restore_cta">Restore Purchases</string>
+    <string name="pro_close_cta">Close</string>
+    <string name="notification_channel_name">NullSpy Pro Alerts</string>
+    <string name="notification_channel_desc">Local alerts from scheduled offline scans and newly installed flagged apps.</string>
+    <string name="notification_scheduled_title">NullSpy Scheduled Scan Alert</string>
+    <string name="notification_install_title">NullSpy New-Install Alert</string>
 </resources>

@@ -26,23 +26,23 @@ jobs:
         with:
           gradle-version: "8.10.2"
 
-      - name: Run JVM unit tests
-        run: gradle testDebugUnitTest --stacktrace
+      - name: Run JVM unit tests (offline + play flavors)
+        run: gradle testOfflineDebugUnitTest testPlayDebugUnitTest --stacktrace
 
-      - name: Build Debug APK (sideload-installable)
-        run: gradle assembleDebug --stacktrace
+      - name: Build Debug APKs (offline + play)
+        run: gradle assembleOfflineDebug assemblePlayDebug --stacktrace
 
-      - name: Build Release APK (unsigned)
-        run: gradle assembleRelease --stacktrace
+      - name: Build Release APKs (unsigned)
+        run: gradle assembleOfflineRelease assemblePlayRelease --stacktrace
 
-      - name: Build Release App Bundle (unsigned unless PLAY_* set)
-        run: gradle :app:bundleRelease --stacktrace
+      - name: Build Play Release App Bundle (unsigned unless PLAY_* set)
+        run: gradle :app:bundlePlayRelease --stacktrace
 
-      - name: Upload App Bundle artifact
+      - name: Upload Play App Bundle artifact
         uses: actions/upload-artifact@v4
         with:
-          name: nullspy-aab
-          path: app/build/outputs/bundle/release/app-release.aab
+          name: nullspy-play-aab
+          path: app/build/outputs/bundle/playRelease/*.aab
           if-no-files-found: error
 
       - name: Upload APK artifacts
@@ -50,6 +50,8 @@ jobs:
         with:
           name: nullspy-apks
           path: |
-            app/build/outputs/apk/debug/*.apk
-            app/build/outputs/apk/release/*.apk
+            app/build/outputs/apk/offline/debug/*.apk
+            app/build/outputs/apk/offline/release/*.apk
+            app/build/outputs/apk/play/debug/*.apk
+            app/build/outputs/apk/play/release/*.apk
           if-no-files-found: error

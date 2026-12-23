@@ -11,10 +11,24 @@ android {
         applicationId = "com.solwhalelabs.phonescanner"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("offline") {
+            dimension = "distribution"
+            buildConfigField("boolean", "HAS_PLAY_BILLING", "false")
+            buildConfigField("String", "DISTRIBUTION_FLAVOR", "\"offline\"")
+        }
+        create("play") {
+            dimension = "distribution"
+            buildConfigField("boolean", "HAS_PLAY_BILLING", "true")
+            buildConfigField("String", "DISTRIBUTION_FLAVOR", "\"play\"")
+        }
     }
 
     // Optional Play upload signing. Only active when all PLAY_* env vars are set,
@@ -63,6 +77,7 @@ android {
 
     buildFeatures {
         viewBinding = true
+        buildConfig = true
     }
 
     testOptions {
@@ -77,7 +92,12 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation("androidx.constraintlayout:constraintlayout:2.2.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    implementation("androidx.work:work-runtime-ktx:2.10.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+
+    // Play Billing is scoped strictly to the 'play' distribution flavor.
+    // The 'offline' flavor carries zero Play Services or billing dependencies.
+    "playImplementation"("com.android.billingclient:billing-ktx:7.1.1")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")

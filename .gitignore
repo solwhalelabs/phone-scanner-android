@@ -14,3 +14,4 @@ captures/
 # Signing material (never commit)
 *.pem
 keystore.env
+.kotlin/
