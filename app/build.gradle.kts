@@ -17,6 +17,28 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Optional Play upload signing. Only active when all PLAY_* env vars are set,
+    // so CI builds stay unsigned and need no secrets.
+    val playKeystoreFile = System.getenv("PLAY_KEYSTORE_FILE")
+    val playKeystorePassword = System.getenv("PLAY_KEYSTORE_PASSWORD")
+    val playKeyAlias = System.getenv("PLAY_KEY_ALIAS")
+    val playKeyPassword = System.getenv("PLAY_KEY_PASSWORD")
+    val hasPlaySigning = !playKeystoreFile.isNullOrBlank() &&
+        !playKeystorePassword.isNullOrBlank() &&
+        !playKeyAlias.isNullOrBlank() &&
+        !playKeyPassword.isNullOrBlank()
+
+    signingConfigs {
+        if (hasPlaySigning) {
+            create("release") {
+                storeFile = file(playKeystoreFile!!)
+                storePassword = playKeystorePassword
+                keyAlias = playKeyAlias
+                keyPassword = playKeyPassword
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -24,6 +46,9 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            if (hasPlaySigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
 

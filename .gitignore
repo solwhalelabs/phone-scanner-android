@@ -10,3 +10,7 @@ captures/
 *.jks
 *.keystore
 .DS_Store
+
+# Signing material (never commit)
+*.pem
+keystore.env

@@ -35,6 +35,16 @@ jobs:
       - name: Build Release APK (unsigned)
         run: gradle assembleRelease --stacktrace
 
+      - name: Build Release App Bundle (unsigned unless PLAY_* set)
+        run: gradle :app:bundleRelease --stacktrace
+
+      - name: Upload App Bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: solwhale-phone-scanner-aab
+          path: app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+
       - name: Upload APK artifacts
         uses: actions/upload-artifact@v4
         with:
