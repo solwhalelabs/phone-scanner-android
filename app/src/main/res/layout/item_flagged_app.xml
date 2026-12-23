@@ -2,79 +2,65 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="10dp"
+    android:layout_marginBottom="8dp"
     android:background="@drawable/bg_card_surface"
-    android:orientation="vertical"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
     android:padding="14dp">
 
+    <ImageView
+        android:id="@+id/ivAppIcon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_icon_frame"
+        android:clipToOutline="true"
+        android:contentDescription="@null"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_app_fallback" />
+
     <LinearLayout
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal">
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
 
         <TextView
             android:id="@+id/tvAppName"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
             android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
             android:maxLines="1"
             android:textColor="@color/text_primary"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            android:textSize="15sp" />
 
         <TextView
-            android:id="@+id/tvSeverityBadge"
-            android:layout_width="wrap_content"
+            android:id="@+id/tvPrimaryReason"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:paddingStart="10dp"
-            android:paddingTop="3dp"
-            android:paddingEnd="10dp"
-            android:paddingBottom="3dp"
-            android:textSize="11sp"
-            android:textStyle="bold" />
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/tvPackageName"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="3dp"
-        android:fontFamily="monospace"
-        android:textColor="@color/text_muted"
-        android:textSize="12sp" />
+    <View
+        android:id="@+id/viewRiskDot"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/bg_dot_circle" />
 
     <TextView
-        android:id="@+id/tvInstaller"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:textColor="@color/accent_blue"
-        android:textSize="12sp" />
-
-    <TextView
-        android:id="@+id/tvReasons"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:lineSpacingExtra="3dp"
-        android:textColor="@color/text_primary"
-        android:textSize="13sp" />
-
-    <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/btnOpenAppInfo"
         android:layout_width="wrap_content"
-        android:layout_height="38dp"
-        android:layout_marginTop="10dp"
-        android:background="@drawable/bg_button_secondary"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp"
-        android:text="@string/open_app_info"
-        android:textAllCaps="false"
-        android:textColor="@color/accent_blue"
-        android:textSize="13sp"
-        android:textStyle="bold" />
-
+        android:layout_height="wrap_content"
+        android:text="›"
+        android:textColor="@color/text_muted"
+        android:textSize="18sp" />
 </LinearLayout>

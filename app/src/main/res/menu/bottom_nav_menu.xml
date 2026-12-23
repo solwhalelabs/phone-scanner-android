@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tab_shield"
+        android:icon="@drawable/ic_nav_shield"
+        android:title="@string/nav_shield" />
+    <item
+        android:id="@+id/tab_apps"
+        android:icon="@drawable/ic_nav_apps"
+        android:title="@string/nav_apps" />
+    <item
+        android:id="@+id/tab_device"
+        android:icon="@drawable/ic_nav_device"
+        android:title="@string/nav_device" />
+    <item
+        android:id="@+id/tab_privacy"
+        android:icon="@drawable/ic_nav_privacy"
+        android:title="@string/nav_privacy" />
+</menu>

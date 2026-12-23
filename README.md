@@ -1,33 +1,35 @@
-# NullSpy (Android)
+# NullSpy — Offline Android Security & Forensics Suite
 
-100% on-device Android spyware scanner by **SolWhale Labs**. Built in Kotlin with **zero `INTERNET` permission** and zero telemetry.
+NullSpy (by [SolWhale Labs](https://solwhalelabs.com/nullspy/)) is a 100% offline Android spyware, device integrity, and permission forensics suite with **zero `INTERNET` permission**.
 
+## What v1.2.0 Checks (100% On-Device)
 
-App page & downloads: https://solwhalelabs.com/nullspy/
-
-## What It Checks Locally
-
-1. **Sideloaded / Non-Play-Store Apps**
-   Inspects installed user packages via Android `PackageManager` and flags apps whose installer is not Google Play Store (`com.android.vending`).
-2. **High-Risk Permission Combos**
-   Flags user apps combining surveillance-grade capabilities:
-   - Accessibility Service (`BIND_ACCESSIBILITY_SERVICE` or active in Android Accessibility Settings) + Overlay / SMS / Call Log / Location / Mic / Camera
-   - Device Admin (`BIND_DEVICE_ADMIN` or active Device Admin) + sensitive permissions
-   - Screen Overlay (`SYSTEM_ALERT_WINDOW`) + multiple sensitive data permissions
-   - SMS + Call Log + Location / Mic / Camera clusters
-3. **Known Stalkerware & Commercial Spyware Package Indicators**
-   Matches installed package names locally (exact match) against `app/src/main/assets/stalkerware-indicators.json`: 615 Android package IDs taken verbatim from [AssoEchap/stalkerware-indicators](https://github.com/AssoEchap/stalkerware-indicators) (Coalition Against Stalkerware), commit `4261561` (20 Oct 2026).
-4. **One-Tap Remediation**
-   Tap **Open App Info** on any flagged app to open Android System Settings (`ACTION_APPLICATION_DETAILS_SETTINGS`) to inspect permissions, revoke access, or uninstall.
+1. **Shield (Overview)**
+   - Animated monochrome radial scan ring and 2×2 module summary (`Apps`, `Device`, `Network`, `Privacy`).
+   - 1-tap offline JSON forensic report export via local `FileProvider` share sheet.
+2. **Apps (Spyware & APK Forensics)**
+   - **Known Stalkerware & Spyware Indicators:** Exact local match against `app/src/main/assets/stalkerware-indicators.json` (615 Android package IDs from [AssoEchap/stalkerware-indicators](https://github.com/AssoEchap/stalkerware-indicators)).
+   - **OEM & Official Store Allowlist:** Recognizes Google Play, Samsung Galaxy Store, Samsung OMC/setup/Smart Switch preinstallers, Xiaomi, Huawei/Honor, OPPO/OnePlus/Realme, Vivo, Amazon Appstore, and system preinstalls so genuine OEM apps are not flagged as sideloaded.
+   - **Signing Certificate Inspector:** Computes APK signing SHA-256 fingerprint and flags `CN=Android Debug` signed user apps and expired certificates.
+   - **Stealth & Persistence:** Detects hidden launcherless user apps, active Accessibility Services, active Device Admins, active Notification Listeners, boot persistence on sideloads, APK dropper capability (`REQUEST_INSTALL_PACKAGES`), battery optimization bypass, and cleartext HTTP traffic.
+   - **App Detail Sheet:** Displays real launcher icon, version, target SDK, installer, exported component count, copyable SHA-256 fingerprint, sensitive permissions, and 1-tap **App Settings** / **Uninstall**.
+3. **Device (OS, Tamper, Network & Hijack Forensics)**
+   - **OS & Boot Integrity:** SELinux mode, bootloader/debug properties, `test-keys`, security patch age (>90d / >180d), and root/instrumentation artifacts (`su`, Magisk, KernelSU, Frida, Xposed, LSPosed).
+   - **Device Hardening:** Screen lock, USB Debugging (ADB), Developer Options, MDM / Device Owner / Profile Owner, and user-installed root CA certificates (`AndroidCAStore`) with Subject CN, Issuer, and expiry.
+   - **Network Guard (Offline):** System HTTP proxy, Encrypted DNS mode, and active VPN transport.
+   - **Live Hijack Surfaces:** Active Accessibility Services, Notification Listeners, Device Admins, enabled third-party keyboards, default SMS/Dialer apps, and mock location apps.
+   - **Carrier Forwarding Helper:** 1-tap dialer launch (`ACTION_DIAL`) for `*#21#` and `*#62#`.
+4. **Privacy (Permission Hub & Downloads Sweep)**
+   - Grouped user-app counts for Camera, Microphone, Background Location, Location, SMS, Call Logs, Contacts, Accessibility, Notification Access, and Install Unknown Apps with 1-tap jump to Android Settings.
+   - Downloads APK sweep for stray `.apk` / `.xapk` installers with SHA-256 fingerprints when accessible under Android scoped storage.
 
 No match does not prove a device is uncompromised.
 
-## Permissions & Privacy
+## Permissions
 
-- **Only permission requested:** `android.permission.QUERY_ALL_PACKAGES` — required on Android 11+ to inspect installed apps locally.
-- **No `INTERNET` permission:** The app cannot open sockets, upload data, or contact any server.
-- **Authorised personal defence:** Designed for checking your own Android device.
-- **Privacy policy:** https://solwhalelabs.com/privacy/#phone-scanner
+- `android.permission.QUERY_ALL_PACKAGES` — required on Android 11+ to inspect installed apps locally.
+- `android.permission.ACCESS_NETWORK_STATE` — read-only local proxy and VPN transport check (cannot open sockets or send data).
+- **Zero `INTERNET` permission:** Explicitly removed in `AndroidManifest.xml`. The app cannot contact any server.
 
 ## Building & Testing
 
@@ -39,5 +41,3 @@ gradle assembleDebug
 gradle assembleRelease
 gradle :app:bundleRelease
 ```
-
-Debug APKs are signed with the standard Android debug key for direct sideload installation. Release APKs and App Bundles are built unsigned unless the `PLAY_*` signing environment variables are set locally.

@@ -1,26 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">NullSpy</string>
-    <string name="app_subtitle">by SolWhale Labs</string>
-    <string name="offline_badge">100% Offline · Zero Internet Permission</string>
-    <string name="scan_cta">Scan This Phone</string>
-    <string name="scanning_label">Scanning device…</string>
-    <string name="scan_again_label">Scan Again</string>
-    <string name="stat_scanned">Apps scanned</string>
-    <string name="stat_sideloaded">Sideloaded</string>
-    <string name="stat_high_risk">High-risk combos</string>
-    <string name="stat_indicators">Known indicators</string>
-    <string name="filter_all">All Flagged</string>
-    <string name="filter_indicators">Indicators</string>
-    <string name="filter_high_risk">High-Risk</string>
+    <string name="offline_badge">Offline</string>
+
+    <string name="nav_shield">Shield</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_privacy">Privacy</string>
+
+    <string name="hero_ready_title">Ready to scan</string>
+    <string name="hero_ready_subtitle">On-device spyware, OS &amp; permission check · Zero network</string>
+    <string name="hero_scanning_title">Scanning device…</string>
+    <string name="hero_scanning_subtitle">Checking apps, certificates, OS integrity &amp; permissions locally</string>
+    <string name="hero_clean_title">No threats found</string>
+    <string name="hero_threats_one">1 threat detected</string>
+    <string name="hero_threats_many">%1$d threats detected</string>
+    <string name="hero_review_one">1 item to review</string>
+    <string name="hero_review_many">%1$d items to review</string>
+    <string name="hero_summary_subtitle">%1$d apps · %2$d device checks · Zero network</string>
+    <string name="last_scan_label">Last scan %1$s</string>
+
+    <string name="scan_cta">Run Full Scan</string>
+    <string name="scanning_label">Scanning…</string>
+    <string name="export_report_cta">Export Offline Report</string>
+    <string name="export_report_error">Run a scan before exporting a report.</string>
+    <string name="export_report_share_title">Share NullSpy Forensic Report</string>
+
+    <string name="tile_apps">Apps</string>
+    <string name="tile_device">Device</string>
+    <string name="tile_network">Network</string>
+    <string name="tile_privacy">Privacy</string>
+    <string name="tile_not_scanned">Not scanned</string>
+
+    <string name="filter_threats">Threats</string>
+    <string name="filter_review">Review</string>
     <string name="filter_sideloaded">Sideloaded</string>
-    <string name="badge_indicator">Indicator</string>
-    <string name="badge_high_risk">High-Risk</string>
-    <string name="badge_sideloaded">Sideloaded</string>
-    <string name="installer_label">Installer: %1$s</string>
-    <string name="open_app_info">Open App Info</string>
-    <string name="empty_clean_scan">No sideloaded apps, high-risk permission combos, or known indicators detected. No match does not prove a device is uncompromised.</string>
-    <string name="empty_filter_match">No apps match this filter.</string>
-    <string name="settings_open_failed">Could not open Android App Info.</string>
-    <string name="footer_disclosure">On-device only · Uses QUERY_ALL_PACKAGES · Zero network access</string>
+    <string name="filter_all">All</string>
+
+    <string name="empty_clean_apps">No threats detected on this device.</string>
+    <string name="empty_clean_sub">No match does not prove a device is uncompromised.</string>
+    <string name="empty_filter_match">No apps in this category.</string>
+
+    <string name="open_app_settings">App Settings</string>
+    <string name="uninstall_app">Uninstall</string>
+    <string name="copy_sha256">Copy SHA-256</string>
+    <string name="copied_sha256">Signing SHA-256 copied</string>
+    <string name="settings_open_failed">Could not open Android Settings.</string>
+
+    <string name="section_os_integrity">OS &amp; BOOT INTEGRITY</string>
+    <string name="section_device_hardening">DEVICE HARDENING</string>
+    <string name="section_network_guard">NETWORK GUARD (OFFLINE)</string>
+    <string name="section_hijack_surfaces">LIVE HIJACK SURFACES</string>
+    <string name="section_user_cas">USER CA CERTIFICATES</string>
+    <string name="section_call_forwarding">CARRIER FORWARDING CHECK</string>
+    <string name="forwarding_hint">Opens your phone dialer with standard carrier interrogation codes. Tap call to check if calls or SMS are forwarded.</string>
+    <string name="forwarding_21">Check *#21#</string>
+    <string name="forwarding_62">Check *#62#</string>
+    <string name="open_settings_action">Open Settings</string>
+
+    <string name="section_permission_hub">PERMISSION HUB</string>
+    <string name="section_downloads_sweep">DOWNLOADS APK SWEEP</string>
+    <string name="privacy_apps_count_one">1 app</string>
+    <string name="privacy_apps_count_many">%1$d apps</string>
+    <string name="privacy_apps_count_zero">0 apps</string>
+
+    <string name="footer_disclosure">100% on-device · Zero network access · SolWhale Labs</string>
 </resources>

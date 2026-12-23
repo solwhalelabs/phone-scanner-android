@@ -1,5 +1,6 @@
 package com.solwhalelabs.phonescanner.ui
 
+import android.content.res.ColorStateList
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.core.content.ContextCompat
@@ -8,16 +9,17 @@ import com.solwhalelabs.phonescanner.R
 import com.solwhalelabs.phonescanner.databinding.ItemFlaggedAppBinding
 import com.solwhalelabs.phonescanner.engine.FlagCategory
 import com.solwhalelabs.phonescanner.engine.ScannedAppResult
+import kotlinx.coroutines.CoroutineScope
 
 class FlaggedAppAdapter(
-    private val onOpenAppInfo: (String) -> Unit
+    private val scope: CoroutineScope,
+    private val onItemClick: (ScannedAppResult) -> Unit
 ) : RecyclerView.Adapter<FlaggedAppAdapter.FlaggedAppViewHolder>() {
 
-    private val items = mutableListOf<ScannedAppResult>()
+    private var items: List<ScannedAppResult> = emptyList()
 
     fun submitList(newItems: List<ScannedAppResult>) {
-        items.clear()
-        items.addAll(newItems)
+        items = newItems
         notifyDataSetChanged()
     }
 
@@ -27,7 +29,7 @@ class FlaggedAppAdapter(
             parent,
             false
         )
-        return FlaggedAppViewHolder(binding, onOpenAppInfo)
+        return FlaggedAppViewHolder(binding, scope, onItemClick)
     }
 
     override fun onBindViewHolder(holder: FlaggedAppViewHolder, position: Int) {
@@ -38,40 +40,27 @@ class FlaggedAppAdapter(
 
     class FlaggedAppViewHolder(
         private val binding: ItemFlaggedAppBinding,
-        private val onOpenAppInfo: (String) -> Unit
+        private val scope: CoroutineScope,
+        private val onItemClick: (ScannedAppResult) -> Unit
     ) : RecyclerView.ViewHolder(binding.root) {
 
         fun bind(item: ScannedAppResult) {
             val ctx = binding.root.context
             binding.tvAppName.text = item.app.appName
-            binding.tvPackageName.text = item.app.packageName
-            binding.tvInstaller.text = ctx.getString(R.string.installer_label, item.installerLabel)
+            binding.tvPrimaryReason.text = item.primaryReason
 
-            val topCategory = item.flags.minByOrNull { it.category.priority }?.category
-            when (topCategory) {
-                FlagCategory.KNOWN_INDICATOR -> {
-                    binding.tvSeverityBadge.text = ctx.getString(R.string.badge_indicator)
-                    binding.tvSeverityBadge.setTextColor(ContextCompat.getColor(ctx, R.color.accent_red))
-                    binding.tvSeverityBadge.setBackgroundResource(R.drawable.bg_badge_red)
-                }
-                FlagCategory.HIGH_RISK_COMBO -> {
-                    binding.tvSeverityBadge.text = ctx.getString(R.string.badge_high_risk)
-                    binding.tvSeverityBadge.setTextColor(ContextCompat.getColor(ctx, R.color.accent_amber))
-                    binding.tvSeverityBadge.setBackgroundResource(R.drawable.bg_badge_amber)
-                }
-                else -> {
-                    binding.tvSeverityBadge.text = ctx.getString(R.string.badge_sideloaded)
-                    binding.tvSeverityBadge.setTextColor(ContextCompat.getColor(ctx, R.color.accent_blue))
-                    binding.tvSeverityBadge.setBackgroundResource(R.drawable.bg_badge_blue)
-                }
+            val dotColor = when (item.primaryCategory) {
+                FlagCategory.THREAT -> R.color.status_threat
+                FlagCategory.REVIEW -> R.color.status_review
+                else -> R.color.status_neutral
             }
+            binding.viewRiskDot.backgroundTintList =
+                ColorStateList.valueOf(ContextCompat.getColor(ctx, dotColor))
 
-            binding.tvReasons.text = item.flags.joinToString("\n") { flag ->
-                "• ${flag.title}: ${flag.detail}"
-            }
+            AppIconLoader.load(ctx, scope, item.app.packageName, binding.ivAppIcon)
 
-            binding.btnOpenAppInfo.setOnClickListener {
-                onOpenAppInfo(item.app.packageName)
+            binding.root.setOnClickListener {
+                onItemClick(item)
             }
         }
     }

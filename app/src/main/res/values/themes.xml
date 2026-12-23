@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.SolWhalePhoneScanner" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="android:windowBackground">@color/bg_obsidian</item>
-        <item name="android:statusBarColor">@color/bg_obsidian</item>
-        <item name="android:navigationBarColor">@color/bg_obsidian</item>
-        <item name="colorPrimary">@color/accent_teal</item>
-        <item name="colorSecondary">@color/accent_blue</item>
-        <item name="colorSurface">@color/bg_card</item>
+        <item name="android:windowBackground">@color/bg_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/cta_white</item>
+        <item name="colorOnPrimary">@color/cta_black</item>
+        <item name="colorSecondary">@color/text_secondary</item>
+        <item name="colorSurface">@color/bg_surface</item>
         <item name="colorOnSurface">@color/text_primary</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.NullSpy.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.NullSpy.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.NullSpy.BottomSheet</item>
+        <item name="android:navigationBarColor">@color/bg_surface</item>
+    </style>
+
+    <style name="Widget.NullSpy.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="android:background">@drawable/bg_bottom_sheet</item>
     </style>
 </resources>
