@@ -9,8 +9,8 @@
 
     <color name="text_primary">#FFFFFF</color>
     <color name="text_secondary">#A1A1AA</color>
-    <color name="text_muted">#71717A</color>
-    <color name="nav_inactive">#636366</color>
+    <color name="text_muted">#8E8E96</color>
+    <color name="nav_inactive">#8E8E96</color>
 
     <color name="cta_white">#FFFFFF</color>
     <color name="cta_white_pressed">#E4E4E7</color>

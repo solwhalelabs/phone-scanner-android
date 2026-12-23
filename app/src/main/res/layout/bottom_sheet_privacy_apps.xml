@@ -14,7 +14,7 @@
         android:layout_height="4dp"
         android:layout_gravity="center_horizontal"
         android:layout_marginBottom="14dp"
-        android:background="@color/border_subtle" />
+        android:background="@drawable/bg_drag_handle" />
 
     <TextView
         android:id="@+id/tvPrivacySheetTitle"

@@ -7,6 +7,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.RectF
 import android.graphics.Typeface
+import android.provider.Settings
 import android.util.AttributeSet
 import android.view.View
 import android.view.animation.LinearInterpolator
@@ -41,7 +42,7 @@ class ScanRingView @JvmOverloads constructor(
     }
 
     private val subTextPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.parseColor("#71717A")
+        color = Color.parseColor("#8E8E96")
         textAlign = Paint.Align.CENTER
         typeface = Typeface.create("sans-serif", Typeface.NORMAL)
     }
@@ -57,7 +58,7 @@ class ScanRingView @JvmOverloads constructor(
     fun setIdle() {
         stopAnim()
         isScanning = false
-        ringPaint.color = Color.parseColor("#3F3F46")
+        ringPaint.color = Color.parseColor("#52525B")
         sweepAngle = 360f
         startAngle = -90f
         centerText = "●"
@@ -72,6 +73,14 @@ class ScanRingView @JvmOverloads constructor(
         sweepAngle = 95f
         centerText = "…"
         subLabel = "SCANNING"
+        val animatorScale = Settings.Global.getFloat(
+            context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f
+        )
+        if (animatorScale == 0f) {
+            // Reduced motion: show a static scanning arc instead of spinning.
+            invalidate()
+            return
+        }
         animator = ValueAnimator.ofFloat(0f, 360f).apply {
             duration = 1100L
             repeatCount = ValueAnimator.INFINITE
@@ -126,7 +135,7 @@ class ScanRingView @JvmOverloads constructor(
         trackPaint.strokeWidth = stroke
         ringPaint.strokeWidth = stroke
 
-        val pad = stroke + 6f
+        val pad = stroke + 6f * resources.displayMetrics.density
         val left = (width - size) / 2f + pad
         val top = (height - size) / 2f + pad
         val right = left + size - pad * 2f

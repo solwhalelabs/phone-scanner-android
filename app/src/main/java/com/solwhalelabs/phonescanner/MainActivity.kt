@@ -19,6 +19,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.bottomsheet.BottomSheetDialog
@@ -441,10 +442,31 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    /** Keeps sheet content clear of the system navigation bar (3-button or gesture). */
+    private fun applySheetNavInset(root: View) {
+        val baseBottom = root.paddingBottom
+        ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
+            v.updatePadding(bottom = baseBottom + insets.getInsets(WindowInsetsCompat.Type.navigationBars()).bottom)
+            insets
+        }
+        if (ViewCompat.isAttachedToWindow(root)) {
+            ViewCompat.requestApplyInsets(root)
+        } else {
+            root.addOnAttachStateChangeListener(object : View.OnAttachStateChangeListener {
+                override fun onViewAttachedToWindow(v: View) {
+                    v.removeOnAttachStateChangeListener(this)
+                    ViewCompat.requestApplyInsets(v)
+                }
+                override fun onViewDetachedFromWindow(v: View) {}
+            })
+        }
+    }
+
     private fun showAppDetailSheet(item: ScannedAppResult) {
         val dialog = BottomSheetDialog(this)
         val sheet = BottomSheetAppDetailBinding.inflate(layoutInflater)
         dialog.setContentView(sheet.root)
+        applySheetNavInset(sheet.root)
 
         AppIconLoader.load(this, lifecycleScope, item.app.packageName, sheet.ivSheetIcon)
         sheet.tvSheetAppName.text = item.app.appName
@@ -517,6 +539,7 @@ class MainActivity : AppCompatActivity() {
         val dialog = BottomSheetDialog(this)
         val sheet = BottomSheetPrivacyAppsBinding.inflate(layoutInflater)
         dialog.setContentView(sheet.root)
+        applySheetNavInset(sheet.root)
 
         sheet.tvPrivacySheetTitle.text = category.title
         sheet.tvPrivacySheetSub.text = if (category.apps.isEmpty()) {
