@@ -1,6 +1,6 @@
-# SolWhale Phone Scanner (Android)
+# NullSpy (Android)
 
-100% on-device Android security scanner by **SolWhale Labs**. Built in Kotlin with **zero `INTERNET` permission** and zero telemetry.
+100% on-device Android spyware scanner by **SolWhale Labs**. Built in Kotlin with **zero `INTERNET` permission** and zero telemetry.
 
 ## What It Checks Locally
 
@@ -24,15 +24,17 @@ No match does not prove a device is uncompromised.
 - **Only permission requested:** `android.permission.QUERY_ALL_PACKAGES` — required on Android 11+ to inspect installed apps locally.
 - **No `INTERNET` permission:** The app cannot open sockets, upload data, or contact any server.
 - **Authorised personal defence:** Designed for checking your own Android device.
+- **Privacy policy:** https://solwhalelabs.com/privacy/#phone-scanner
 
 ## Building & Testing
 
-Requirements: JDK 17, Android SDK 35, Gradle 8.10.2.
+Requirements: JDK 17+, Android SDK 35, Gradle 8.10.2.
 
 ```bash
 gradle testDebugUnitTest
 gradle assembleDebug
 gradle assembleRelease
+gradle :app:bundleRelease
 ```
 
-Debug APKs are signed with the standard Android debug key for direct sideload installation. Release APKs are built unsigned for signing prior to store distribution.
+Debug APKs are signed with the standard Android debug key for direct sideload installation. Release APKs and App Bundles are built unsigned unless the `PLAY_*` signing environment variables are set locally.

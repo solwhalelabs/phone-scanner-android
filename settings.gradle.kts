@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SolWhalePhoneScanner"
+rootProject.name = "NullSpy"
 include(":app")

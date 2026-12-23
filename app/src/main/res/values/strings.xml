@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SolWhale Phone Scanner</string>
+    <string name="app_name">NullSpy</string>
+    <string name="app_subtitle">by SolWhale Labs</string>
     <string name="offline_badge">100% Offline · Zero Internet Permission</string>
     <string name="scan_cta">Scan This Phone</string>
     <string name="scanning_label">Scanning device…</string>

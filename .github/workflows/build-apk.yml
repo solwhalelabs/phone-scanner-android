@@ -41,14 +41,14 @@ jobs:
       - name: Upload App Bundle artifact
         uses: actions/upload-artifact@v4
         with:
-          name: solwhale-phone-scanner-aab
+          name: nullspy-aab
           path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
 
       - name: Upload APK artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: solwhale-phone-scanner-apks
+          name: nullspy-apks
           path: |
             app/build/outputs/apk/debug/*.apk
             app/build/outputs/apk/release/*.apk
