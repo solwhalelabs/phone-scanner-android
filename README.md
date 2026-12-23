@@ -2,6 +2,9 @@
 
 100% on-device Android spyware scanner by **SolWhale Labs**. Built in Kotlin with **zero `INTERNET` permission** and zero telemetry.
 
+
+App page & downloads: https://solwhalelabs.com/nullspy/
+
 ## What It Checks Locally
 
 1. **Sideloaded / Non-Play-Store Apps**
