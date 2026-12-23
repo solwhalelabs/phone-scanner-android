@@ -18,7 +18,7 @@
     <string name="badge_sideloaded">Sideloaded</string>
     <string name="installer_label">Installer: %1$s</string>
     <string name="open_app_info">Open App Info</string>
-    <string name="empty_clean_scan">No sideloaded apps, high-risk permission combos, or known indicators detected.</string>
+    <string name="empty_clean_scan">No sideloaded apps, high-risk permission combos, or known indicators detected. No match does not prove a device is uncompromised.</string>
     <string name="empty_filter_match">No apps match this filter.</string>
     <string name="settings_open_failed">Could not open Android App Info.</string>
     <string name="footer_disclosure">On-device only · Uses QUERY_ALL_PACKAGES · Zero network access</string>

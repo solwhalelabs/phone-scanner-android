@@ -5,6 +5,9 @@ class ScannerEngine(
     private val selfPackageName: String = "com.solwhalelabs.phonescanner"
 ) {
 
+    private val exactIndicatorMap: Map<String, IndicatorRule> =
+        indicators.associateBy { it.pattern.lowercase() }
+
     companion object {
         const val PLAY_STORE_INSTALLER = "com.android.vending"
 
@@ -68,7 +71,7 @@ class ScannerEngine(
                 AppFlag(
                     category = FlagCategory.KNOWN_INDICATOR,
                     title = "Known indicator: ${matchedIndicator.family}",
-                    detail = "Package matches ${matchedIndicator.pattern} (${matchedIndicator.source})."
+                    detail = "Exact package match in ${matchedIndicator.source}."
                 )
             )
         }
@@ -100,16 +103,7 @@ class ScannerEngine(
     }
 
     private fun matchIndicator(packageName: String): IndicatorRule? {
-        val pkg = packageName.lowercase()
-        return indicators.firstOrNull { rule ->
-            when (rule.matchType) {
-                MatchType.EXACT -> pkg == rule.pattern
-                MatchType.PREFIX -> {
-                    val trimmed = rule.pattern.removeSuffix(".")
-                    pkg == trimmed || pkg.startsWith(rule.pattern)
-                }
-            }
-        }
+        return exactIndicatorMap[packageName.lowercase()]
     }
 
     private fun evaluatePermissionCombos(app: InstalledAppInfo): List<AppFlag> {

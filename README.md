@@ -13,9 +13,11 @@
    - Screen Overlay (`SYSTEM_ALERT_WINDOW`) + multiple sensitive data permissions
    - SMS + Call Log + Location / Mic / Camera clusters
 3. **Known Stalkerware & Commercial Spyware Package Indicators**
-   Matches installed package names locally against `app/src/main/assets/stalkerware-indicators.json`, attributed to Coalition Against Stalkerware and ESET indicator conventions.
+   Matches installed package names locally (exact match) against `app/src/main/assets/stalkerware-indicators.json`: 615 Android package IDs taken verbatim from [AssoEchap/stalkerware-indicators](https://github.com/AssoEchap/stalkerware-indicators) (Coalition Against Stalkerware), commit `4261561` (20 Oct 2026).
 4. **One-Tap Remediation**
    Tap **Open App Info** on any flagged app to open Android System Settings (`ACTION_APPLICATION_DETAILS_SETTINGS`) to inspect permissions, revoke access, or uninstall.
+
+No match does not prove a device is uncompromised.
 
 ## Permissions & Privacy
 

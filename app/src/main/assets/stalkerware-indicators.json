@@ -1,28 +1,3085 @@
 {
-  "schemaVersion": 1,
-  "attribution": "Documented Android stalkerware and commercial spyware package naming conventions attributed to Coalition Against Stalkerware and ESET indicator lists.",
-  "indicators": [
-    { "id": "sw-mspy", "family": "mSpy", "matchType": "prefix", "pattern": "com.mspy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-flexispy", "family": "FlexiSPY", "matchType": "prefix", "pattern": "com.flexispy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-cerberus", "family": "Cerberus", "matchType": "prefix", "pattern": "com.cerberusapp.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-hoverwatch", "family": "Hoverwatch", "matchType": "prefix", "pattern": "com.hoverwatch.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-kidsguard", "family": "KidsGuard Pro", "matchType": "prefix", "pattern": "com.kidsguard.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-clevguard", "family": "ClevGuard", "matchType": "prefix", "pattern": "com.clevguard.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-cocospy", "family": "Cocospy", "matchType": "prefix", "pattern": "com.cocospy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-spyic", "family": "Spyic", "matchType": "prefix", "pattern": "com.spyic.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-thetruthspy", "family": "TheTruthSpy", "matchType": "prefix", "pattern": "com.thetruthspy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-mobistealth", "family": "MobiStealth", "matchType": "prefix", "pattern": "com.mobistealth.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-xnspy", "family": "XNSPY", "matchType": "prefix", "pattern": "com.xnspy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-spyzie", "family": "Spyzie", "matchType": "prefix", "pattern": "com.spyzie.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-spyera", "family": "Spyera", "matchType": "prefix", "pattern": "com.spyera.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-ispyoo", "family": "iSpyoo", "matchType": "prefix", "pattern": "com.ispyoo.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-copy9", "family": "Copy9", "matchType": "prefix", "pattern": "com.copy9.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-umobix", "family": "uMobix", "matchType": "prefix", "pattern": "com.umobix.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-eyezy", "family": "eyeZy", "matchType": "prefix", "pattern": "com.eyezy.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-spybubble", "family": "SpyBubble", "matchType": "prefix", "pattern": "com.spybubble.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-highster", "family": "Highster Mobile", "matchType": "prefix", "pattern": "com.highstermobile.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-stealthgenie", "family": "StealthGenie", "matchType": "prefix", "pattern": "com.stealthgenie.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-spyhuman", "family": "SpyHuman", "matchType": "prefix", "pattern": "com.spyhuman.", "source": "Coalition Against Stalkerware / ESET" },
-    { "id": "sw-reptilicus", "family": "Reptilicus", "matchType": "prefix", "pattern": "com.reptilicus.", "source": "Coalition Against Stalkerware / ESET" }
-  ]
+ "schemaVersion": 2,
+ "source": "AssoEchap / Coalition Against Stalkerware (stalkerware-indicators)",
+ "upstream_url": "https://github.com/AssoEchap/stalkerware-indicators",
+ "upstream_commit": "426156175adc84af7fbdd41486c046f9ecb40436",
+ "upstream_date": "2026-10-20T19:19:33Z",
+ "count": 615,
+ "indicators": [
+  {
+   "package": "com.apspy.app",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fone",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.guest",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ispyoo",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ispyoo.traceyou",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mxspy",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spyzee",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.systemservice",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.thetruth",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ttsapp.catchcheating",
+   "name": "TheTruthSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.innovaspy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.hellospy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.googlesettings.setting",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.hellospy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.hellospy.system",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.maxxspy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.maxxspy.system",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobiispy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobiispy.system",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mrblue.setting",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mrbluetooth.setting",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mrtred.setred",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.prophoto.editor",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.topspy",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.topspy.system",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.virsys.tracker",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wifiset.service",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wifisettings.service",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "googlesettings.setting",
+   "name": "HelloSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sa.app",
+   "name": "SpyAdvice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.brot.storage.work",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.cycle.start.mess",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.thecybernanny.andapp",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.androidcoreapp.androidbackup",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.delphiboardlayer.androidcoreapp",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.reptilicus.clientapp",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.system_updater_abs341",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.vkurhandler",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "se.vkur.clientapp",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "yc.sysupd.client",
+   "name": "Reptilicus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.retina.phonesheriff",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.retina21.ms41",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.retina22.ms6",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl22.retinaspy",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.retinasoft.ephonetracker",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl15.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl16.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl17.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl18.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl19.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl20.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rspl21.nanny.android",
+   "name": "PhoneSheriff",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ownspy.android",
+   "name": "OwnSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.system.kernel",
+   "name": "OwnSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aiyi.admin",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.cocospy",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.cocospy",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.cocospy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.fonemonitor",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.spyine",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.spyzie",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.duiyun.spyic",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.minspy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.minspy.v3",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.cocospy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.fonemonitor",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.fonemonitor.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.minspy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.neatspy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.safespy.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.safespy.v3",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.spyic.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.spyic.v3",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.spyier.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.spyine.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.spyzie.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.dy.spyzie.v4",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sc.teensafe.v2",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spyic",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wb.production",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ws.sc",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ws.scli",
+   "name": "Cocospy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mit.viptrackpro",
+   "name": "VIPTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mit.networkadapter",
+   "name": "VIPTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tag.viptrack",
+   "name": "VIPTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.EasyLogger",
+   "name": "EasyLogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.Easylogger",
+   "name": "EasyLogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.Elogger",
+   "name": "EasyLogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.childsafetytracker",
+   "name": "EasyLogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.seniorsafety",
+   "name": "EasyLogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.monitor.debug",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.monitor.null",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.monitornull",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.monitor",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnt",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnta",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntah",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntb",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntd",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnte",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntf",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntg",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnth",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnti",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntj",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntk",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntl",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntm",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntn",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnto",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntp",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntq",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntr",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnts",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntt",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntu",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntv",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntw",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntx",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mnty",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mntz",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "cmf0.c3b5bm90zq.patch",
+   "name": "Hoverwatch",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.letmespy",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.letmespy2",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.letmespy3",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.letmespy4",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.letmespy5",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.lms",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.remote",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.remote1",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.lidwin.remote2",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.radeal.lms4",
+   "name": "LetMeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngi",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngj",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngk",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngl",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngn",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngo",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngp",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngq",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngr",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngs",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngt",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngu",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngv",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngw",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngx",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngy",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.core.mngz",
+   "name": "Snoopza",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.audiorec",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.call_rec_hidden",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.keylogger",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.spy_call_recorder",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.recorder",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.videorec",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.apps.anti_theft",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.apps.rct.CellTrackerActivity",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.dev4playapps.whatsdeleted",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gcm_call_sms_tracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gcm_call_sms_tracker.updated",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gcm_call_tracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gcm_celltracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.local_cell_tracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.local_cell_tracker_updated",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.soh",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackerapps.whatsaptracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackmyphone_pro",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackmyphones.livefamilytracker",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackmyphones.recoverphoneusingchatmessages",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackmyphones.tmpusingchatmessages",
+   "name": "TrackMyPhones",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.vvt.android.syncmanager",
+   "name": "FlexiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.telephony.android",
+   "name": "FlexiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fp.backup",
+   "name": "FlexiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.phone.dialer",
+   "name": "FlexiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberuss",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus.persona",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus.persona2",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus.kids",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus.client",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.surebrec",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ssurebrec",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.cerberus.enterprise",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lsdroid.lsp",
+   "name": "Cerberus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "android.helper.system",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "android.sys.process",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.keyboardhelper",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mspy.lite",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "core.framework",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.eyezy.android",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "core.update.framework",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "med.mspy.mspy",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "system.framework",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "update.service.android",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "update.service.android.installer",
+   "name": "mSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.com.app.com.app.aplintal",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.insapp2",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.meuspy",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.cloud.aplicativo",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.cloud.backup",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.daggers.gameap",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.daggers.toshtec",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.phonecell.cloud1",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.phonecell.go5ge",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.phonecell.maps",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.phonecell.radio",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.phonecell.services",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.sistema.aplicativo",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.monsthers.gameap",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "in.servidor.service",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.galaxys.gameap",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.gamelevel.playstart",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.gamelevel.cloudv3",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tutorial.instalao",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aisistem.instalao",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.appfornecedor.legal",
+   "name": "MeuSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.atracker.app",
+   "name": "AppSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.agpstracker.app",
+   "name": "AppSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aphonetracker.app",
+   "name": "AppSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.afreesmstracker.app",
+   "name": "AppSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobilefindfree",
+   "name": "AppSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "a.tck.lvmchi",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.androdid.inteernet.aa21111227",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.jyotin.ct",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.lrvciyti.unrxnfig",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.m.service.control",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mob.service.control",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobile.gps",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobile.loc",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobiletracker",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobiletrackerfree.secondapp",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobiletrackerfree.www",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mtf.d",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.netowrk.service",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.services.phone",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "g.google.llc",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.mob.control",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.mob.service2020",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.phone.control2020",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.protect.children",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.protect.parental",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.secu.children",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.security.parental",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mob.protect.children",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mob.service.parental2020",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.controlparental2020",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.monitor.child2021",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.monitor.child2022",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.monitor.child2023",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.monitor.child2034",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.parental2021",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.protect.children",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mobile.protect.children2020",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "security.mobile.parental",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "service.download.app",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tracker.mob.gps",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "yogaworkouts.dailyyoga.yogafitness",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.get.mtf",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mtf.download",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.protect.download",
+   "name": "MobileTrackerFree",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.internet.a20200817",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.internet.a20210916",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.internet.a20220729",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.internet.a20220829",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.internet.a20220914",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sec.android.internet.im.service.im20190118",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sec.android.internet.im.service.im20190419",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sec.android.internet.im.service.im20210815",
+   "name": "iKeyMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.panspy.android",
+   "name": "PanSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.androidlost",
+   "name": "AndroidLost",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.androidlost.smshandler",
+   "name": "AndroidLost",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.metasploit.stage",
+   "name": "Metasploit",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.spy24.wifi",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.openanotherapp",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ir.spy24.updater",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ir.spy24.wifi",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.spy24.systemwifi",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.spy24.spy24installer",
+   "name": "Spy24",
+   "type": "stalkerware"
+  },
+  {
+   "package": "wosc.cwf",
+   "name": "CatWatchful",
+   "type": "stalkerware"
+  },
+  {
+   "package": "wosc.cwf2",
+   "name": "CatWatchful",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.wosc.androidclient",
+   "name": "CatWatchful",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.secure.smsgps",
+   "name": "HighsterMobile",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.autoforward.monitor",
+   "name": "HighsterMobile",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.phonespector.app",
+   "name": "HighsterMobile",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ddiutilities.monitor",
+   "name": "HighsterMobile",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.imonitor.ainfo",
+   "name": "iMonitorSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "inc.imonitor",
+   "name": "iMonitorSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.poleward.burghs.hydrotherapy.homonymously",
+   "name": "MobileTool",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.urates.amirates.suffocate.chiliast",
+   "name": "MobileTool",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.connecting.updived.hygeist.interplays",
+   "name": "MobileTool",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.runaki.synclogs",
+   "name": "ShadowSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.client.requestlogs",
+   "name": "ShadowSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.shadow.client.android",
+   "name": "ShadowSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.cldprotect",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "m.mobile.control",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.saxfamqvxj",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.safesecureservice",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.myappspqwddeexo",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.yurpdpvxnybmlgh",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spyhumanrev",
+   "name": "SpyHuman",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tuner.funnelwebview",
+   "name": "uMobix",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.system.user",
+   "name": "uMobix",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.play.services",
+   "name": "uMobix",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ant.spymie.keylogger",
+   "name": "Spymie",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.services",
+   "name": "TheOneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.omg",
+   "name": "TheOneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.kids.pro",
+   "name": "ClevGuard",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.kids.whatsapp",
+   "name": "ClevGuard",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spappm_mondow.alarm",
+   "name": "EasyPhoneTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.monspap.alarm",
+   "name": "EasyPhoneTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aleghe.hatra",
+   "name": "EasyPhoneTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.snapchat.trmonap",
+   "name": "EasyPhoneTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.snapch.monabcab",
+   "name": "EasyPhoneTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.pt.bark",
+   "name": "bark",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sl360",
+   "name": "SpyLive360",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.itqredn8dzrl",
+   "name": "SpyLive360",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wifi0",
+   "name": "SpyLive360",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.w0f0",
+   "name": "SpyLive360",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.w1f1",
+   "name": "SpyLive360",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.system.task",
+   "name": "XNSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.map.system",
+   "name": "XNSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.xnspy.dashboard",
+   "name": "XNSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.psac.a.processservice",
+   "name": "MobiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ns.antapp.module",
+   "name": "NeoSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.nsmon.guard",
+   "name": "NeoSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "city.russ.alltrackercorp",
+   "name": "AllTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "city.russ.alltrackerfamily",
+   "name": "AllTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "city.russ.alltrackerinstaller",
+   "name": "AllTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.alltracker.security",
+   "name": "AllTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spapptrakapp.alarm",
+   "name": "SpyPhoneApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spatrakappp.alarm",
+   "name": "SpyPhoneApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ibm.fb",
+   "name": "AndroidMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tech.logsettings",
+   "name": "TalkLog",
+   "type": "stalkerware"
+  },
+  {
+   "package": "t.tools.app",
+   "name": "TalkLog",
+   "type": "stalkerware"
+  },
+  {
+   "package": "technic.settings",
+   "name": "TalkLog",
+   "type": "stalkerware"
+  },
+  {
+   "package": "iqual.calculadora.pro",
+   "name": "SpyMasterPro",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.semantic.childcontrol",
+   "name": "SpyMasterPro",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.hp.vd",
+   "name": "FreeAndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.hp.vc",
+   "name": "FreeAndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.googleplay.settings",
+   "name": "NetSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bettertomorrowapps.spyyourlovefree",
+   "name": "CouplerTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bytepioneers.coupletracker",
+   "name": "CouplerTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobile.loki",
+   "name": "GPSTrackerLoki",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobile.asgard",
+   "name": "GPSTrackerLoki",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spyapp247.system",
+   "name": "SpyApp247",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.service.mug",
+   "name": "SpyMug",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wwtspy",
+   "name": "WtSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wtspy.apps",
+   "name": "WtSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.xno.systemservice",
+   "name": "Xnore",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.kfhdha.fkjfgjdi",
+   "name": "EspiaoAndroid",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.avi.scbase",
+   "name": "pcTattletale",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wSpyEra",
+   "name": "SpyEra",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.maceda.android.antifurtow",
+   "name": "AntiFurtoDroid",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gizmoquip.smstracker",
+   "name": "CallSMSTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aif.tracksp",
+   "name": "AiSpyer",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spytoapp.system",
+   "name": "SpyToApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.saloomughal.spyapp",
+   "name": "BlurSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.system.devicelogs",
+   "name": "AppMia",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tools.secretcamcorder",
+   "name": "SecretCamRecorder",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ru.usafe.u_safe",
+   "name": "Unisafe",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ru.usafe.usafe",
+   "name": "Unisafe",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ru.usafe.kid.unisafekids",
+   "name": "Unisafe",
+   "type": "stalkerware"
+  },
+  {
+   "package": "su.unisafe.unisafe",
+   "name": "Unisafe",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackvieo",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviep",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackvieq",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackvier",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackvies",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviet",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackvieu",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviev",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviex",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviey",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trackviez",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.cybrook.trustserv",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.lifecircle",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.trackview.pro",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "cn.trackview.shentan",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "cybrook.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackvieo",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviep",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackvieq",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackvier",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackvies",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviet",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackvieu",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviev",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviex",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviey",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trackviez",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.cybrook.trustserv",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.homesafe",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.trackview.pro",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tv.familynk",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tv.familynl",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "us.trackview",
+   "name": "TrackView",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tracking_smartphone",
+   "name": "TrackingSmartphone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.app.remote_control",
+   "name": "TrackingSmartphone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ts_settings",
+   "name": "TrackingSmartphone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.phonetrackerofficial",
+   "name": "SpyphoneMobileTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.phonetrackerofficial1",
+   "name": "SpyphoneMobileTracker",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mg.locations.track5",
+   "name": "OneLocator",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.realtime.spyapp",
+   "name": "RealtimeSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.backup.tt",
+   "name": "jjspy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "apk.screenshotrecorder",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "apk.keylogger",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "apk.kgl",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "apk.kwoapsnde",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.clipboardmanager",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.facecapture",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.gpstracker",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.keylogger",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.keylogger2",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.klogger",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.screenrecorder",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.as.urllogger",
+   "name": "AndroidSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "afs.hbmoczc",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "bv.vemzye",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.amon",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.monitorchecker",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "fod.loqpf",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ifk.ghumlh",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "mhu.bylbcwc",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "oo.ptkqyawh",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "sy.slvzccd",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "vmf.uxytqgrl",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "vn.ehkfqgvn",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "yr.tubjypbl",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.dromon",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "kenkbltcf.pwpwkvdwmjk",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "iiw.orqjtwbkx",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "efexmsz.mzuooelftl",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "fka.ugsonrqogw",
+   "name": "AndroidPolice",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mango.findmyphone",
+   "name": "FindMyPhone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mango.findmyphone2",
+   "name": "FindMyPhone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mango.findmyphone3",
+   "name": "FindMyPhone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bulgakov.controlphone",
+   "name": "Bulgok",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bulgakov.bug",
+   "name": "Bulgok",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bul.b",
+   "name": "Bulgok",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.fystem.maps",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.system.maps",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.google.android.bacfup",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.google.android.safe",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wzogle.zndroid.yacfup",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.qzogle.xndroid.jacfup",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.qzogle.xndroid.jacfut",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.qzogle.android.jacfut",
+   "name": "Tracku",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.protect",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.aixlunro.uqfhkagb",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bzbqbkya.hgozttiu",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gzomoyig.qwgawtaz",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.inputmethod.latinmy",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ntckdlhc.oifhnjwp",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.selgdg.febgdsra",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.selgdg.mardsdaf",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sepfsp.jasend",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.bnahrrbc.kwexsnhl",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tbntxear.vfmkjxme",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fbhpdsej.gnuebduy",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.uxgbipup.pdtvcgzc",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.uzoifhzk.qmqnpwaf",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.zkftwsel.fqnoquuv",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mnwkvijy.wzyxgrft",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.kidlogger.kidlogger",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.teslineservice.kidl5",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.someapp1.somecorp2",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fhekpqbq.otlzonjx",
+   "name": "KidsShield",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ajygpxjy.bnthtjou",
+   "name": "SpyKontrol",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.udxlbuno.plwnnhop",
+   "name": "SpyKontrol",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.igyluazm.iytdhsky",
+   "name": "SpyKontrol",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.callhist.calltr",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.catrsy.jaluc",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.cellph.montrb",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.dbzbpr.skt",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.elpatr.woac",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ernell.thht",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gh.ob",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.greatdata",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.kidsmobmon",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobitra.todv",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobphn.monit",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobtr.danbel",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mophtr.td",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.phone.tracker.smsb",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.phtranlo.tifach",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rephko.stha",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.s2m",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.s2m.seas",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sap4mobile",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.smart",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.smartback",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.smstra.xanris",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spy2mobile",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spy2mobile.light",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.stmrsa.htxt",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tccplos.spth",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tevi.walpi",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.tracker.sms.mobile",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trackzone.kids",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trandmon.tool",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.trphwhat.prob",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.viewcalls.rem",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.viewsms.remb",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.whtrack.monit",
+   "name": "Trackplus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.at.wwka",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ati.client",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ati.monitor",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ati.webwatcherconsole",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.atinc.slcompanion",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.atiw.wc",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.awarenesstech.monitor",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.awarenesstech.wwpapp",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.awarenesstechnologies.sideloadedws",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.awti.slc",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.screentime",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ww.companion",
+   "name": "WebWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.cryzp.leplluln",
+   "name": "MyCellSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.pser.sysutils",
+   "name": "MyCellSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sev.android.systemdev",
+   "name": "MyCellSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.chaoqi.spyapp",
+   "name": "Spylix",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.sec.provider.mobile.android",
+   "name": "MonitorUltra",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.thewispy",
+   "name": "TheWiSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "YWZiZDFjZTg2NTZlOGI4NDkyYWJjZDJjZDE5ZTM0Mjk.MzkwMmNhZGFiZGZhMjMyZjQzNTJkYmQ1ODg1ZjI1NzA",
+   "name": "Observer",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.system.settings",
+   "name": "Observer",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobileservices2.synchronization",
+   "name": "Mrecorder",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mrecorder.callrecorder",
+   "name": "Mrecorder",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobileservice.sync",
+   "name": "Mrecorder",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.connection.manager",
+   "name": "Mrecorder",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.popo.analyse",
+   "name": "PhoneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wlset.info",
+   "name": "PhoneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.shadyspy.monitor",
+   "name": "ShadySpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ass.antitheft",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ass.remotesecurity",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ass.ladieschildprotection",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ots.ladieschildprotection",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ots.remotesecurity",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ots.antitheft",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.softalogy.thiefguard",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.ots.womenchildsafety",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.gss.whereismyphone",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.smart.guardoffline",
+   "name": "AbsoluTrack",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.AwamiSolution.smartkeylogger",
+   "name": "SmartKeylogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.traccar.client",
+   "name": "Traccar",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.traccar.client.hidden",
+   "name": "Traccar",
+   "type": "stalkerware"
+  },
+  {
+   "package": "dell.scream.application",
+   "name": "SpyNote",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.spynote.software.stubspynote",
+   "name": "SpyNote",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tej.flashkeylogger",
+   "name": "FlashKeylogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tej.flashkeyloggerpro",
+   "name": "FlashKeylogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "tej.flashkeylogges",
+   "name": "FlashKeylogger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "stealthLight.sys",
+   "name": "MobiStealth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "phone.Secure",
+   "name": "MobiStealth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "and.LocatorTrial",
+   "name": "MobiStealth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "and.GuardTrial",
+   "name": "MobiStealth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "lookOut.Secure",
+   "name": "MobiStealth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "one.enix.smsforward",
+   "name": "SMSForward",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.droid.talk218",
+   "name": "Ahmyth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "ahmyth.mine.king.ahmyth",
+   "name": "Ahmyth",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.xhunter.client",
+   "name": "xHunter",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.preference.help.mole",
+   "name": "BosSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.mobilespy.io",
+   "name": "Fenced",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fenced.ai",
+   "name": "Fenced",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.rastreadordenamorado",
+   "name": "RastreadorDeNamorado",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.wifi.tracker",
+   "name": "Trackji",
+   "type": "stalkerware"
+  },
+  {
+   "package": "xd.spy.app",
+   "name": "XDSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.remote.app",
+   "name": "XploitSPY",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.devspark.securityotp",
+   "name": "SpySMS",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.droidwatcher",
+   "name": "DroidWatcher",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.rana_aditya.child",
+   "name": "Spyzier",
+   "type": "stalkerware"
+  },
+  {
+   "package": "me.hawkshaw",
+   "name": "AndroidSpyApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "net.majorkernelpanic.spydroid",
+   "name": "SpyDroid",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.ghazi.sms",
+   "name": "SpyAppGhazi",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.hyadesinc.curiosus",
+   "name": "Curiosus",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.lovespy.app",
+   "name": "LoveSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "edu.virginia.cs.cs4720.ispy",
+   "name": "ISpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "in.spyapp.patanjali.android",
+   "name": "PatanSpyApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.github.muneebwanee.dash",
+   "name": "Dash",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.femimesusu.libapasopi",
+   "name": "SpyApp",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.my.spy.app",
+   "name": "MySpyApps",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.system.app",
+   "name": "OneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.android.settings.app",
+   "name": "OneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "seC.fqjx.sqBB",
+   "name": "OneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.qwertyuiop.asdfghjkl",
+   "name": "OneSpy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.alienmanfc6.wheresmyandroid",
+   "name": "WheresMyDroid",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wisemo.wsmguest.v18",
+   "name": "WiseMo",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.wisemo.host.v10",
+   "name": "WiseMo",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.findmykids.app",
+   "name": "FindMyKids",
+   "type": "stalkerware"
+  },
+  {
+   "package": "org.findmykids.child",
+   "name": "FindMyKids",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.moxlndmp.uhzhgzjh",
+   "name": "BrunoEspiao",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.fzvsdrtb.qamlhxri",
+   "name": "BrunoEspiao",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.thaxygpc.xjsjobpn",
+   "name": "BrunoEspiao",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.nhevvtmt.thinkquo",
+   "name": "BrunoEspiao",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.jgeuhcex.ejcxndak",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.eytewqrm.wvdkgmrl",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.epbzrqcg.syzzkuqx",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.laucass.phonecontrolenabler",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.laucass.phonecontroltarget",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.laucass.androsmscontrol",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.juzyuwqt.thxxnjvf",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.epasufob.kybavfgt",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "pl.spyone.agent2",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "Aktualizacja.apps",
+   "name": "Spyone",
+   "type": "stalkerware"
+  },
+  {
+   "package": "br.com.eaglespy",
+   "name": "eagleSPY",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.pvojpamt.tzzyqjyb",
+   "name": "PhoneMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.monitor.phone.s0ft.phonemonitor",
+   "name": "PhoneMonitor",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.google.android.network",
+   "name": "Buhsam",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.example.reverseshell2",
+   "name": "AndroRat",
+   "type": "stalkerware"
+  },
+  {
+   "package": "update.service.android.pynger",
+   "name": "Spynger",
+   "type": "stalkerware"
+  },
+  {
+   "package": "app.everspy.ru",
+   "name": "Everspy",
+   "type": "stalkerware"
+  },
+  {
+   "package": "io.github.vvb2060.packageinstaller.test",
+   "name": "Msafely",
+   "type": "stalkerware"
+  },
+  {
+   "package": "com.simundkarten.g4.cc.starter",
+   "name": "Stalkerware",
+   "type": "stalkerware"
+  }
+ ]
 }

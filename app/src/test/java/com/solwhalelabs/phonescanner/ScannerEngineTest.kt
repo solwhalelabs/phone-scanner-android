@@ -14,27 +14,9 @@ import org.junit.Test
 class ScannerEngineTest {
 
     private val defaultIndicators = listOf(
-        IndicatorRule(
-            id = "sw-mspy",
-            family = "mSpy",
-            matchType = MatchType.PREFIX,
-            pattern = "com.mspy.",
-            source = "Coalition Against Stalkerware / ESET"
-        ),
-        IndicatorRule(
-            id = "sw-flexispy",
-            family = "FlexiSPY",
-            matchType = MatchType.PREFIX,
-            pattern = "com.flexispy.",
-            source = "Coalition Against Stalkerware / ESET"
-        ),
-        IndicatorRule(
-            id = "sw-cerberus",
-            family = "Cerberus",
-            matchType = MatchType.PREFIX,
-            pattern = "com.cerberusapp.",
-            source = "Coalition Against Stalkerware / ESET"
-        )
+        IndicatorRule("com.thetruth", "TheTruthSpy", MatchType.EXACT, "com.thetruth", "AssoEchap / Coalition Against Stalkerware (stalkerware-indicators)"),
+        IndicatorRule("com.ispyoo", "iSpyoo", MatchType.EXACT, "com.ispyoo", "AssoEchap / Coalition Against Stalkerware (stalkerware-indicators)"),
+        IndicatorRule("com.mspy.lite", "mSpy", MatchType.EXACT, "com.mspy.lite", "AssoEchap / Coalition Against Stalkerware (stalkerware-indicators)")
     )
 
     private val engine = ScannerEngine(defaultIndicators)
@@ -111,7 +93,7 @@ class ScannerEngineTest {
     fun knownStalkerwarePackageIndicatorMatchesLocally() {
         val stalkerApp = InstalledAppInfo(
             appName = "Update Service",
-            packageName = "com.mspy.core",
+            packageName = "com.thetruth",
             versionName = "1.4",
             installerPackage = null,
             isSystemApp = false,
@@ -127,7 +109,23 @@ class ScannerEngineTest {
         assertTrue(result.hasKnownIndicator)
         assertTrue(result.isSideloaded)
         assertTrue(result.hasHighRiskCombo)
-        assertTrue(result.flags.any { it.title.contains("mSpy") })
+        assertTrue(result.flags.any { it.title.contains("TheTruthSpy") })
+    }
+
+    @Test
+    fun exactMatchDoesNotFlagSimilarPackageNames() {
+        val lookalike = InstalledAppInfo("Truth Notes", "com.thetruth.notes", "1.0", ScannerEngine.PLAY_STORE_INSTALLER, false, emptySet())
+        assertFalse(engine.evaluateApp(lookalike).hasKnownIndicator)
+    }
+
+    @Test
+    fun bundledUpstreamAssetContainsRealPackageIds() {
+        val f = listOf(java.io.File("src/main/assets/stalkerware-indicators.json"), java.io.File("app/src/main/assets/stalkerware-indicators.json")).first { it.exists() }
+        val rules = IndicatorLoader.parseJson(f.readText())
+        val ids = rules.map { it.pattern }.toSet()
+        assertTrue(ids.contains("com.thetruth"))
+        assertTrue(ids.contains("com.ispyoo"))
+        assertEquals(org.json.JSONObject(f.readText()).getInt("count"), rules.size)
     }
 
     @Test
@@ -154,30 +152,25 @@ class ScannerEngineTest {
     fun indicatorLoaderParsesJsonSchemaCleanly() {
         val json = """
             {
-              "schemaVersion": 1,
+              "source": "AssoEchap / Coalition Against Stalkerware (stalkerware-indicators)",
+              "count": 1,
               "indicators": [
-                {
-                  "id": "sw-xnspy",
-                  "family": "XNSPY",
-                  "matchType": "prefix",
-                  "pattern": "com.xnspy.",
-                  "source": "Coalition Against Stalkerware / ESET"
-                }
+                { "package": "com.ispyoo", "name": "iSpyoo", "type": "stalkerware" }
               ]
             }
         """.trimIndent()
 
         val parsed = IndicatorLoader.parseJson(json)
         assertEquals(1, parsed.size)
-        assertEquals("XNSPY", parsed.first().family)
-        assertEquals(MatchType.PREFIX, parsed.first().matchType)
+        assertEquals("iSpyoo", parsed.first().family)
+        assertEquals(MatchType.EXACT, parsed.first().matchType)
 
         val customEngine = ScannerEngine(parsed)
         val report = customEngine.scan(
             listOf(
                 InstalledAppInfo(
                     appName = "Sync",
-                    packageName = "com.xnspy.agent",
+                    packageName = "com.ispyoo",
                     versionName = "1.0",
                     installerPackage = null,
                     isSystemApp = false,
